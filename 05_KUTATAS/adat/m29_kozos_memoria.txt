@@ -1,0 +1,6 @@
+Közös memória a macOS webnézetében (macOS 27.3, 2026-12-28), a 06_PELDAK/meres/kozos_memoria/futtat.sh kimenete, esetenként három egyező futás.
+cím                 fejléc     crossOriginIsolated  SharedArrayBuffer  WebAssembly-memória háttérszálnak
+http://localhost    nincs      false                undefined          DataCloneError
+http://localhost    COOP+COEP  true                 function           átment
+tauri://localhost   nincs      false                undefined          DataCloneError
+tauri://localhost   COOP+COEP  true                 undefined          átment

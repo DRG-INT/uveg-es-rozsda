@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cedula-letrehoz"
+description = "Enables the cedula_letrehoz command without any pre-configured scope."
+commands.allow = ["cedula_letrehoz"]
+
+[[permission]]
+identifier = "deny-cedula-letrehoz"
+description = "Denies the cedula_letrehoz command without any pre-configured scope."
+commands.deny = ["cedula_letrehoz"]

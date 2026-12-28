@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cedula-modosit"
+description = "Enables the cedula_modosit command without any pre-configured scope."
+commands.allow = ["cedula_modosit"]
+
+[[permission]]
+identifier = "deny-cedula-modosit"
+description = "Denies the cedula_modosit command without any pre-configured scope."
+commands.deny = ["cedula_modosit"]

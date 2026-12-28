@@ -1,0 +1,46 @@
+   Compiling cedula v0.1.0 (~/Tauri_Konyv/06_PELDAK/cedula/src-tauri)
+    Finished `test` profile [unoptimized] target(s) in 52.08s
+     Running unittests src/lib.rs (~/Tauri_Konyv/06_PELDAK/target/debug/deps/cedula_lib-58e9e7539981b363)
+
+running 16 tests
+test adat::proba::a_cim_hataresetei ... ok
+test adat::proba::a_cimke_ekezettel_is_cimke ... ok
+test adat::proba::ismeretlen_mezo_hiba ... ok
+test beallitas::proba::oda_es_vissza ... ok
+test behozatal::proba::cimenkent_egy_cedula ... ok
+test hiba::proba::a_belso_reszlet_nem_jut_ki ... ok
+test hiba::proba::a_felhasznaloi_hiba_kijut ... ok
+test hivatkozas::proba::csak_a_vart_alak_jut_at ... ok
+test proba::a_beallitasablak_nem_fer_a_cedulakhoz ... cedula_lista not allowed on window "beallitasok", webview "beallitasok", URL: local
+
+allowed on: [windows: "main", URL: local]
+
+referenced by: capability: fo, permission: allow-cedula-lista
+ok
+test proba::a_behozas_minden_kotegrol_szol ... ok
+test proba::a_hibas_hivas_nem_jut_a_fuggvenyig ... "invalid args `vazlat` for command `cedula_letrehoz`: command cedula_letrehoz missing required key vazlat"
+"invalid args `vazlat` for command `cedula_letrehoz`: missing field `cim`"
+"invalid args `vazlat` for command `cedula_letrehoz`: unknown field `admin`, expected `cim` or `szoveg`"
+"invalid args `vazlat` for command `cedula_letrehoz`: invalid type: integer `5`, expected a string"
+ok
+test proba::letrehoz_keres_torol ... ok
+test tar::proba::a_keresomezo_nem_lekerdezes ... ok
+test tar::proba::a_lepcsok_egyszer_futnak ... ok
+test tar::proba::atiras_es_torles_a_keresoben_is_latszik ... ok
+test tar::proba::ekezet_nelkul_is_megtalalja ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/main.rs (~/Tauri_Konyv/06_PELDAK/target/debug/deps/cedula-bd97fd0894e9f6a5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cedula_lib
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+nice -n 5 cargo test -j6 -- --nocapture --test-threads=1  7.71s user 1.85s system 16% cpu 58.126 total

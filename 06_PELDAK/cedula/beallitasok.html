@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <title>Beállítások</title>
+    <link rel="stylesheet" href="/src/stilus.css" />
+    <script type="module" src="/src/beallitasok.ts"></script>
+  </head>
+  <body class="beallitasok">
+    <form id="beallitas">
+      <label for="tema">Színek</label>
+      <select id="tema">
+        <option value="rendszer">A rendszer szerint</option>
+        <option value="vilagos">Világos</option>
+        <option value="sotet">Sötét</option>
+      </select>
+      <label class="sor">
+        <input id="kerdez" type="checkbox" />
+        Törlés előtt kérdezzen
+      </label>
+      <label class="sor">
+        <input id="talca" type="checkbox" />
+        Bezáráskor a tálcán maradjon
+      </label>
+      <output id="allapot" role="status"></output>
+    </form>
+  </body>
+</html>

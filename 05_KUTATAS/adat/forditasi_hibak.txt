@@ -1,0 +1,79 @@
+=== pub parancs a lib.rs-ben
+error[E0255]: the name `__cmd__koszon` is defined multiple times
+ --> src/lib.rs:3:8
+  |
+2 | #[tauri::command]
+  | ----------------- previous definition of the macro `__cmd__koszon` here
+3 | pub fn koszon(nev: &str) -> Result<String, String> {
+  |        -^^^^^
+  |        |
+  |        `__cmd__koszon` reimported here
+  |        help: remove unnecessary import
+--
+error[E0255]: the name `__tauri_command_name_koszon` is defined multiple times
+ --> src/lib.rs:3:8
+  |
+2 | #[tauri::command]
+  | ----------------- previous definition of the macro `__tauri_command_name_koszon` here
+3 | pub fn koszon(nev: &str) -> Result<String, String> {
+  |        -^^^^^
+  |        |
+  |        `__tauri_command_name_koszon` reimported here
+  |        help: remove unnecessary import
+--
+error: could not compile `elso` (lib) due to 2 previous errors
+=== kölcsönzött paraméter, Result nélkül
+error[E0277]: async commands that contain references as inputs must return a `Result`
+ --> src/lib.rs:3:31
+  |
+3 | async fn koszon(nev: &str) -> String {
+  |                               ^^^^^^ the trait `AsyncCommandMustReturnResult` is not implemented for `std::string::String`
+  |
+help: the trait `AsyncCommandMustReturnResult` is implemented for `Result<A, B>`
+ --> src/lib.rs:3:31
+  |
+3 | async fn koszon(nev: &str) -> String {
+--
+error[E0597]: `__tauri_message__` does not live long enough
+   --> src/lib.rs:2:1
+    |
+  2 | #[tauri::command]
+    | ^^^^^^^^^^^^^^^^-
+    | |               |
+    | |               `__tauri_message__` dropped here while still borrowed
+    | borrowed value does not live long enough
+    | argument requires that `__tauri_message__` is borrowed for `'static`
+...
+--
+error: could not compile `elso` (lib) due to 2 previous errors
+=== nem olvasható típus
+error[E0252]: the name `__cmd__koszon` is defined multiple times
+ --> src/lib.rs:6:4
+  |
+6 | fn koszon(nev: Nev) -> Result<String, String> {
+  |    ^^^^^^ `__cmd__koszon` reimported here
+  |
+  = note: `__cmd__koszon` must be defined only once in the macro namespace of this module
+help: you can use `as` to change the binding name of the import
+  |
+6 | fn koszon as other___cmd__koszon(nev: Nev) -> Result<String, String> {
+--
+error[E0252]: the name `__tauri_command_name_koszon` is defined multiple times
+ --> src/lib.rs:6:4
+  |
+6 | fn koszon(nev: Nev) -> Result<String, String> {
+  |    ^^^^^^ `__tauri_command_name_koszon` reimported here
+  |
+  = note: `__tauri_command_name_koszon` must be defined only once in the macro namespace of this module
+help: you can use `as` to change the binding name of the import
+  |
+6 | fn koszon as other___tauri_command_name_koszon(nev: Nev) -> Result<String, String> {
+--
+error[E0277]: the trait bound `Nev: CommandArg<'_, tauri_runtime_wry::Wry<EventLoopMessage>>` is not satisfied
+  --> src/lib.rs:4:1
+   |
+ 4 | #[tauri::command]
+   | ^^^^^^^^^^^^^^^^^ unsatisfied trait bound
+...
+17 |         .invoke_handler(tauri::generate_handler![koszon])
+   |                         -------------------------------- in this macro invocation

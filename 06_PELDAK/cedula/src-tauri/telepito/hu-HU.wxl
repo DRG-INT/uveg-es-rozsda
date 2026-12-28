@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization Culture="hu-HU" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="LaunchApp">A(z) Cédula indítása</String>
+  <String Id="DowngradeErrorMessage">A(z) Cédula újabb változata már telepítve van.</String>
+  <String Id="PathEnvVarFeature">A program mappája bekerül a rendszer PATH változójába, így bárhonnan indítható.</String>
+  <String Id="InstallAppFeature">A(z) Cédula telepítése.</String>
+</WixLocalization>

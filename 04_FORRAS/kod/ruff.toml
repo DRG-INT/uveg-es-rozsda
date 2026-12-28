@@ -1,0 +1,7 @@
+line-length = 200
+target-version = "py313"
+extend-exclude = ["csomag"]
+[lint]
+select = ["E", "F", "W", "B", "I", "UP", "SIM", "PLE", "RUF100"]
+# E501: a szövegsorok hosszúak. E741: l = lap, vonal. B023: a rajzoló zárványok azonnal lefutnak. SIM905: a szólisták így olvashatók.
+ignore = ["E501", "E741", "B023", "SIM905"]

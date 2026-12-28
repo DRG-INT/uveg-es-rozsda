@@ -1,0 +1,19 @@
+
+running 4 tests
+test proba::fajlnevek ... ok
+test proba::felcserelt_valaszok ... ok
+Ezt az adatbázist a program újabb változata készítette (3. lépcső, ez a változat 2-ig ismeri). Frissítsd a programot.
+test proba::ujabb_adatbazis ... ok
+1.1.0: 1007
+1.2.0: 992
+2.0.0: 982
+test proba::tizedannyi_gep ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests feladatok
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,1 @@
+ird: {"mellekelt_ms":"11.00","varakozo_ms":"0.00"}

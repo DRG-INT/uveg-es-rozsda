@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cedula-behoz"
+description = "Enables the cedula_behoz command without any pre-configured scope."
+commands.allow = ["cedula_behoz"]
+
+[[permission]]
+identifier = "deny-cedula-behoz"
+description = "Denies the cedula_behoz command without any pre-configured scope."
+commands.deny = ["cedula_behoz"]

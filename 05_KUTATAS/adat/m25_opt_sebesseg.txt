@@ -1,0 +1,90 @@
+## opt-level=3, 1. futás
+1000 egyenként: 143.2 ms
+1000 egy tranzakcióban: 11.6 ms
+98 000 kötegenként: 1936.5 ms
+keresés 100 000 közt: „”: 0.5 ms
+keresés 100 000 közt: „tuzo”: 43.8 ms
+keresés 100 000 közt: „híd kap”: 35.1 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.3 ms
+a fájl: 56.1 MB
+## opt-level=3, 2. futás
+1000 egyenként: 106.2 ms
+1000 egy tranzakcióban: 11.7 ms
+98 000 kötegenként: 1692.6 ms
+keresés 100 000 közt: „”: 0.6 ms
+keresés 100 000 közt: „tuzo”: 45.6 ms
+keresés 100 000 közt: „híd kap”: 37.7 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.3 ms
+a fájl: 56.1 MB
+## opt-level=3, 3. futás
+1000 egyenként: 110.4 ms
+1000 egy tranzakcióban: 11.7 ms
+98 000 kötegenként: 1581.7 ms
+keresés 100 000 közt: „”: 0.5 ms
+keresés 100 000 közt: „tuzo”: 42.7 ms
+keresés 100 000 közt: „híd kap”: 33.5 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.3 ms
+a fájl: 56.1 MB
+## opt-level=s, 1. futás
+1000 egyenként: 138.0 ms
+1000 egy tranzakcióban: 12.7 ms
+98 000 kötegenként: 1855.2 ms
+keresés 100 000 közt: „”: 0.6 ms
+keresés 100 000 közt: „tuzo”: 46.6 ms
+keresés 100 000 közt: „híd kap”: 39.3 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.4 ms
+a fájl: 56.1 MB
+## opt-level=s, 2. futás
+1000 egyenként: 128.8 ms
+1000 egy tranzakcióban: 12.8 ms
+98 000 kötegenként: 1983.2 ms
+keresés 100 000 közt: „”: 0.6 ms
+keresés 100 000 közt: „tuzo”: 51.6 ms
+keresés 100 000 közt: „híd kap”: 40.3 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.4 ms
+a fájl: 56.1 MB
+## opt-level=s, 3. futás
+1000 egyenként: 111.3 ms
+1000 egy tranzakcióban: 12.6 ms
+98 000 kötegenként: 1813.4 ms
+keresés 100 000 közt: „”: 0.6 ms
+keresés 100 000 közt: „tuzo”: 48.0 ms
+keresés 100 000 közt: „híd kap”: 37.2 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.3 ms
+a fájl: 56.1 MB
+## opt-level=z, 1. futás
+1000 egyenként: 180.2 ms
+1000 egy tranzakcióban: 16.5 ms
+98 000 kötegenként: 2359.9 ms
+keresés 100 000 közt: „”: 1.2 ms
+keresés 100 000 közt: „tuzo”: 65.8 ms
+keresés 100 000 közt: „híd kap”: 55.6 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.4 ms
+a fájl: 56.1 MB
+## opt-level=z, 2. futás
+1000 egyenként: 127.0 ms
+1000 egy tranzakcióban: 16.5 ms
+98 000 kötegenként: 2523.6 ms
+keresés 100 000 közt: „”: 1.2 ms
+keresés 100 000 közt: „tuzo”: 72.8 ms
+keresés 100 000 közt: „híd kap”: 56.8 ms
+keresés 100 000 közt: „99999”: 0.1 ms
+keresés 100 000 közt: „nincsilyen”: 0.4 ms
+a fájl: 56.1 MB
+## opt-level=z, 3. futás
+1000 egyenként: 123.5 ms
+1000 egy tranzakcióban: 16.3 ms
+98 000 kötegenként: 2270.3 ms
+keresés 100 000 közt: „”: 1.2 ms
+keresés 100 000 közt: „tuzo”: 65.1 ms
+keresés 100 000 közt: „híd kap”: 54.5 ms
+keresés 100 000 közt: „99999”: 0.2 ms
+keresés 100 000 közt: „nincsilyen”: 0.5 ms
+a fájl: 56.1 MB

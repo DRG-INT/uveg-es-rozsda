@@ -1,0 +1,1 @@
+{ "app": { "security": { "pattern": { "use": "isolation", "options": { "dir": "../izolacio" } } } } }

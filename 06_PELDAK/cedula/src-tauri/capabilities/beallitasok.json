@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "beallitasok",
+  "description": "A beállításablak: csak a beállítások, cédula nem.",
+  "windows": ["beallitasok"],
+  "permissions": ["allow-beallitas-olvas", "allow-beallitas-ir"]
+}

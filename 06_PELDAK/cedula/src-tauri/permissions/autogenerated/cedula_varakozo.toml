@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cedula-varakozo"
+description = "Enables the cedula_varakozo command without any pre-configured scope."
+commands.allow = ["cedula_varakozo"]
+
+[[permission]]
+identifier = "deny-cedula-varakozo"
+description = "Denies the cedula_varakozo command without any pre-configured scope."
+commands.deny = ["cedula_varakozo"]

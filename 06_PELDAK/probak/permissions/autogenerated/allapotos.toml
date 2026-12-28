@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-allapotos"
+description = "Enables the allapotos command without any pre-configured scope."
+commands.allow = ["allapotos"]
+
+[[permission]]
+identifier = "deny-allapotos"
+description = "Denies the allapotos command without any pre-configured scope."
+commands.deny = ["allapotos"]

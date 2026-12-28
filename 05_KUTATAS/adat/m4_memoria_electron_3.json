@@ -1,0 +1,26 @@
+{
+ "folyamatok": [
+  {
+   "nev": "Electron",
+   "labnyom_mb": 44.6,
+   "rss_mb": 126.3
+  },
+  {
+   "nev": "Electron Helper",
+   "labnyom_mb": 15.2,
+   "rss_mb": 55.4
+  },
+  {
+   "nev": "Electron Helper",
+   "labnyom_mb": 9.6,
+   "rss_mb": 35.4
+  },
+  {
+   "nev": "Electron Helper (Renderer)",
+   "labnyom_mb": 18.5,
+   "rss_mb": 69.6
+  }
+ ],
+ "osszes_labnyom_mb": 87.9,
+ "osszes_rss_mb": 286.7
+}

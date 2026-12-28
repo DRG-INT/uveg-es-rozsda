@@ -1,0 +1,20 @@
+setup: kész ablak a beállításból: false
+Ready
+WindowEvent { label: "a", event: Focused(true) }
+WindowEvent { label: "a", event: CloseRequested { api: CloseRequestApi(Sender { .. }) } }
+  -> prevent_close
+WindowEvent { label: "a", event: CloseRequested { api: CloseRequestApi(Sender { .. }) } }
+WindowEvent { label: "a", event: Destroyed }
+ExitRequested { code: None, api: ExitRequestApi { tx: Sender { .. }, code: None } }
+Resumed
+Exit
+indulas: Cédula = latszik
+indulas: Item-0 = latszik
+bezaras utan: Cédula = rejtve
+bezaras utan: Item-0 = latszik
+bezaras utan: Beállítások = latszik
+dock utan: Cédula = latszik
+dock utan: Item-0 = latszik
+dock utan: Beállítások = latszik
+beallitasok bezarva: Cédula = latszik
+beallitasok bezarva: Item-0 = latszik

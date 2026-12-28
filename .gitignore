@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+.venv/
+.ruff_cache/
+node_modules/
+target/
+tiltott.txt
+04_FORRAS/kod/csomag/
+04_FORRAS/typst/belso.pdf
+# lefordított programok, fordítási naplók és az érintetlen hivatalos sablon
+06_PELDAK/cedula/dist/
+06_PELDAK/cedula/src-tauri/binaries/
+06_PELDAK/**/gen/schemas/
+06_PELDAK/meres/bin_*
+06_PELDAK/meres/cedula
+06_PELDAK/meres/szamlalo
+06_PELDAK/meres/naplo_*.txt
+06_PELDAK/meres/sablon/
+# a kutatási nyersanyag helyben marad; csak a mérések és az ábrák adatai kivételek
+05_KUTATAS/*
+!05_KUTATAS/adat/
+05_KUTATAS/adat/konfig_statisztika.txt
+!05_KUTATAS/web/
+05_KUTATAS/web/*
+!05_KUTATAS/web/commons/

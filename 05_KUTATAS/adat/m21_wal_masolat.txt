@@ -1,0 +1,3 @@
+a.db 500
+masolat.db 0
+mentes.db 500

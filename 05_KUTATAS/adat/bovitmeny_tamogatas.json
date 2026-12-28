@@ -1,0 +1,242 @@
+{
+ "autostart": {
+  "verzio": "2.7.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "barcode-scanner": {
+  "verzio": "2.5.3",
+  "windows": "none",
+  "linux": "none",
+  "macos": "none",
+  "android": "full",
+  "ios": "full"
+ },
+ "biometric": {
+  "verzio": "2.5.0",
+  "windows": "none",
+  "linux": "none",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "cli": {
+  "verzio": "2.5.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "clipboard-manager": {
+  "verzio": "2.5.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "deep-link": {
+  "verzio": "2.6.3",
+  "windows": "full",
+  "linux": "full",
+  "macos": "partial",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "dialog": {
+  "verzio": "2.9.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "fs": {
+  "verzio": "2.8.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "geolocation": {
+  "verzio": "2.5.0",
+  "windows": "none",
+  "linux": "none",
+  "macos": "none",
+  "android": "full",
+  "ios": "full"
+ },
+ "global-shortcut": {
+  "verzio": "2.4.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "haptics": {
+  "verzio": "2.4.2",
+  "windows": "none",
+  "linux": "none",
+  "macos": "none",
+  "android": "full",
+  "ios": "full"
+ },
+ "http": {
+  "verzio": "2.10.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "localhost": {
+  "verzio": "2.4.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "log": {
+  "verzio": "2.10.2",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "nfc": {
+  "verzio": "2.4.2",
+  "windows": "none",
+  "linux": "none",
+  "macos": "none",
+  "android": "full",
+  "ios": "full"
+ },
+ "notification": {
+  "verzio": "2.8.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "opener": {
+  "verzio": "2.7.3",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "os": {
+  "verzio": "2.4.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "persisted-scope": {
+  "verzio": "2.5.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "positioner": {
+  "verzio": "2.4.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "process": {
+  "verzio": "2.4.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "shell": {
+  "verzio": "2.6.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "partial",
+  "ios": "partial"
+ },
+ "single-instance": {
+  "verzio": "2.5.5",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "sql": {
+  "verzio": "2.7.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "store": {
+  "verzio": "2.5.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "stronghold": {
+  "verzio": "2.4.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "updater": {
+  "verzio": "2.14.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ },
+ "upload": {
+  "verzio": "2.5.0",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "websocket": {
+  "verzio": "2.5.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "full",
+  "ios": "full"
+ },
+ "window-state": {
+  "verzio": "2.5.1",
+  "windows": "full",
+  "linux": "full",
+  "macos": "full",
+  "android": "none",
+  "ios": "none"
+ }
+}

@@ -1,0 +1,17 @@
+[package]
+name = "tauri-plugin-mentes"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Forgó biztonsági másolat a program egy fájljáról"
+links = "tauri-plugin-mentes"
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tauri = "2.13"
+thiserror = "2"
+
+[workspace]

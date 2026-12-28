@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cédula</title>
+    <link rel="stylesheet" href="/src/stilus.css" />
+    <script type="module" src="/src/fo.ts"></script>
+  </head>
+  <body>
+    <aside>
+      <label for="keres">Keresés</label>
+      <input id="keres" type="search" autocomplete="off" />
+      <ul id="lista" aria-label="Cédulák"></ul>
+    </aside>
+    <main>
+      <form id="lap">
+        <label for="cim">Cím</label>
+        <input id="cim" maxlength="120" autocomplete="off" />
+        <label for="szoveg">Szöveg</label>
+        <textarea id="szoveg"></textarea>
+        <p id="cimkek"></p>
+        <p id="hivatkozasok"></p>
+        <footer>
+          <button>Mentés</button>
+          <button id="uj" type="button">Új cédula</button>
+          <button id="torol" type="button" disabled>Törlés</button>
+          <button id="szamol" type="button">Számolás</button>
+          <output id="allapot" role="status"></output>
+        </footer>
+      </form>
+    </main>
+  </body>
+</html>

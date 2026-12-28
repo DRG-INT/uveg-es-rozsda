@@ -1,0 +1,107 @@
+    Finished `release` profile [optimized] target(s) in 2m 03s
+    Analyzing ~/Tauri_Konyv/06_PELDAK/target/release/cedula
+
+ File  .text     Size Crate
+15.7%  27.6%   1.2MiB cedula_lib
+10.9%  19.1% 842.2KiB [Unknown]
+ 7.5%  13.2% 579.7KiB std
+ 5.7%  10.1% 442.5KiB tauri
+ 2.8%   4.9% 214.8KiB regex_automata
+ 1.4%   2.4% 105.6KiB regex_syntax
+ 1.2%   2.1%  91.9KiB tao
+ 1.0%   1.7%  75.0KiB aho_corasick
+ 0.9%   1.6%  72.2KiB muda
+ 0.7%   1.3%  57.5KiB wry
+ 0.7%   1.3%  55.9KiB libsqlite3_sys
+ 0.7%   1.2%  52.0KiB tauri_plugin_shell
+ 0.6%   1.0%  46.1KiB tokio
+ 0.6%   1.0%  45.6KiB tauri_utils
+ 0.6%   1.0%  43.5KiB url
+ 0.5%   0.8%  35.5KiB brotli_decompressor
+ 0.4%   0.7%  31.3KiB serde_json
+ 0.4%   0.6%  28.0KiB encoding_rs
+ 0.4%   0.6%  27.1KiB idna
+ 0.3%   0.6%  25.6KiB infer
+ 0.3%   0.6%  24.7KiB http
+ 0.3%   0.5%  21.5KiB rfd
+ 0.3%   0.4%  19.7KiB rusqlite
+ 0.3%   0.4%  19.7KiB time
+ 0.2%   0.4%  18.8KiB tauri_plugin_log
+ 0.2%   0.4%  17.1KiB tauri_runtime_wry
+ 0.2%   0.3%  14.0KiB urlpattern
+ 0.2%   0.3%  13.7KiB objc2_app_kit
+ 0.2%   0.3%  12.1KiB fern
+ 0.1%   0.3%  11.5KiB regex
+ 0.1%   0.2%   9.1KiB fdeflate
+ 0.1%   0.2%   8.9KiB tray_icon
+ 0.1%   0.2%   8.9KiB crossbeam_channel
+ 0.1%   0.2%   7.2KiB miniz_oxide
+ 0.1%   0.2%   6.7KiB icu_normalizer
+ 0.1%   0.1%   6.5KiB objc2
+ 0.1%   0.1%   6.2KiB png
+ 0.1%   0.1%   6.0KiB cfb
+ 0.1%   0.1%   5.7KiB tauri_plugin_single_instance
+ 0.1%   0.1%   5.2KiB tauri_plugin_opener
+ 0.1%   0.1%   5.0KiB glob
+ 0.1%   0.1%   4.7KiB anyhow
+ 0.1%   0.1%   4.4KiB bytes
+ 0.1%   0.1%   4.3KiB flate2
+ 0.1%   0.1%   4.2KiB serde_core
+ 0.0%   0.1%   3.8KiB tauri_runtime
+ 0.0%   0.1%   3.6KiB memchr
+ 0.0%   0.1%   3.2KiB mime
+ 0.0%   0.1%   3.1KiB semver
+ 0.0%   0.1%   3.1KiB tauri_plugin_deep_link
+ 0.0%   0.1%   2.8KiB objc2_foundation
+ 0.0%   0.1%   2.7KiB open
+ 0.0%   0.1%   2.3KiB crc32fast
+ 0.0%   0.1%   2.3KiB dispatch2
+ 0.0%   0.0%   2.1KiB log
+ 0.0%   0.0%   1.7KiB tauri_plugin_window_state
+ 0.0%   0.0%   1.6KiB tauri_plugin_fs
+ 0.0%   0.0%   1.6KiB objc2_encode
+ 0.0%   0.0%   1.5KiB zmij
+ 0.0%   0.0%   1.5KiB tauri_plugin_dialog
+ 0.0%   0.0%   1.2KiB percent_encoding
+ 0.0%   0.0%   1.1KiB serde
+ 0.0%   0.0%     996B objc2_web_kit
+ 0.0%   0.0%     972B json_patch
+ 0.0%   0.0%     940B serialize_to_javascript
+ 0.0%   0.0%     924B icu_collections
+ 0.0%   0.0%     824B shared_child
+ 0.0%   0.0%     636B foldhash
+ 0.0%   0.0%     580B simd_adler32
+ 0.0%   0.0%     572B window_vibrancy
+ 0.0%   0.0%     564B time_core
+ 0.0%   0.0%     544B toml
+ 0.0%   0.0%     468B cookie
+ 0.0%   0.0%     436B itoa
+ 0.0%   0.0%     436B dirs_sys
+ 0.0%   0.0%     436B form_urlencoded
+ 0.0%   0.0%     424B __rustc
+ 0.0%   0.0%     384B dirs
+ 0.0%   0.0%     364B mio
+ 0.0%   0.0%     340B getrandom
+ 0.0%   0.0%     320B smallvec
+ 0.0%   0.0%     316B dpi
+ 0.0%   0.0%     288B simdutf8
+ 0.0%   0.0%     276B plist
+ 0.0%   0.0%     248B hashbrown
+ 0.0%   0.0%     244B os_pipe
+ 0.0%   0.0%     100B objc2_exception_helper
+ 0.0%   0.0%      68B phf_shared
+ 0.0%   0.0%      64B uuid
+ 0.0%   0.0%      48B keyboard_types
+ 0.0%   0.0%      40B erased_serde
+ 0.0%   0.0%      36B block2
+ 0.0%   0.0%      36B raw_window_handle
+ 0.0%   0.0%      20B winnow
+ 0.0%   0.0%      16B jsonptr
+ 0.0%   0.0%      16B zerovec
+ 0.0%   0.0%      16B core_graphics
+ 0.0%   0.0%      12B cedula
+ 0.0%   0.0%       8B walkdir
+57.0% 100.0%   4.3MiB .text section size, the file size is 7.5MiB
+
+Note: numbers above are a result of guesswork. They are not 100% correct and never will be.
+kód 0

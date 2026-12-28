@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Közös memória</title>
+<script>
+  const o = {
+    eredet: location.origin,
+    elkulonitett: self.crossOriginIsolated,
+    sab: typeof SharedArrayBuffer,
+  };
+  const kesz = (szal) => {
+    o.szal = szal;
+    webkit.messageHandlers.ki.postMessage(JSON.stringify(o));
+  };
+  // A WebAssembly közös memóriáját átadjuk egy háttérszálnak, az beleír egy számot.
+  const munka = `onmessage = (e) => {
+    try {
+      Atomics.store(new Int32Array(e.data), 0, 42);
+      postMessage("átment");
+    } catch (x) {
+      postMessage(String(x));
+    }
+  };`;
+  try {
+    const m = new WebAssembly.Memory({ initial: 1, maximum: 1, shared: true });
+    const w = new Worker(URL.createObjectURL(new Blob([munka], { type: "text/javascript" })));
+    w.onmessage = (e) => {
+      o.ertek = Atomics.load(new Int32Array(m.buffer), 0);
+      kesz(e.data);
+    };
+    w.onerror = () => kesz("a háttérszál nem indult el");
+    w.onmessageerror = () => kesz("az üzenet nem olvasható");
+    w.postMessage(m.buffer);
+  } catch (x) {
+    kesz(String(x));
+  }
+</script>

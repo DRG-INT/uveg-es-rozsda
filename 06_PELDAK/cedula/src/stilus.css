@@ -1,0 +1,194 @@
+:root {
+  --lap: #f4f1e8;
+  --kartya: #fffdf7;
+  --tinta: #16232e;
+  --halvany: #5c6872;
+  --vonal: #cfc8b6;
+  --kiemel: #0c6f7c;
+  --rozsda: #b4532a;
+  color-scheme: light;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+
+:root[data-tema="sotet"] {
+  --lap: #101b26;
+  --kartya: #182736;
+  --tinta: #e8ebe6;
+  --halvany: #9fb0bb;
+  --vonal: #2f4253;
+  --kiemel: #58bccb;
+  --rozsda: #e08a5a;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="vilagos"]) {
+    --lap: #101b26;
+    --kartya: #182736;
+    --tinta: #e8ebe6;
+    --halvany: #9fb0bb;
+    --vonal: #2f4253;
+    --kiemel: #58bccb;
+    --rozsda: #e08a5a;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  height: 100vh;
+  margin: 0;
+  background: var(--lap);
+  color: var(--tinta);
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+  border-right: 1px solid var(--vonal);
+  overflow: hidden;
+}
+
+label {
+  color: var(--halvany);
+  font-size: 0.86rem;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--vonal);
+  border-radius: 6px;
+  background: var(--kartya);
+  color: inherit;
+  font: inherit;
+}
+
+#lista {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+#lista button {
+  display: grid;
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-left: 4px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+}
+
+#lista button[aria-current="true"] {
+  border-left-color: var(--rozsda);
+  background: var(--kartya);
+}
+
+#lista small {
+  color: var(--halvany);
+}
+
+main {
+  padding: 1rem 1.2rem;
+}
+
+#lap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  height: 100%;
+}
+
+#cim {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+#szoveg {
+  flex: 1;
+  resize: none;
+}
+
+#cimkek {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--kiemel);
+}
+
+#hivatkozasok {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+#hivatkozasok button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: var(--kiemel);
+  text-align: left;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+button {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--vonal);
+  border-radius: 6px;
+  background: var(--kartya);
+  color: inherit;
+  font: inherit;
+}
+
+button:disabled {
+  opacity: 0.45;
+}
+
+footer button:first-child {
+  border-color: var(--kiemel);
+  background: var(--kiemel);
+  color: var(--lap);
+}
+
+:focus-visible {
+  outline: 2px solid var(--kiemel);
+  outline-offset: 1px;
+}
+
+.beallitasok {
+  display: block;
+  padding: 1.4rem;
+}
+
+.beallitasok .sor {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1rem 0;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.sor input {
+  width: auto;
+}

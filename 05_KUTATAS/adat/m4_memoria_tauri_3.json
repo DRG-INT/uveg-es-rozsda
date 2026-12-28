@@ -1,0 +1,26 @@
+{
+ "folyamatok": [
+  {
+   "nev": "bin_hid",
+   "labnyom_mb": 28.0,
+   "rss_mb": 84.4
+  },
+  {
+   "nev": "com.apple.WebKit.GPU",
+   "labnyom_mb": 11.9,
+   "rss_mb": 14.4
+  },
+  {
+   "nev": "com.apple.WebKit.WebContent",
+   "labnyom_mb": 14.5,
+   "rss_mb": 26.3
+  },
+  {
+   "nev": "com.apple.WebKit.Networking",
+   "labnyom_mb": 6.7,
+   "rss_mb": 8.4
+  }
+ ],
+ "osszes_labnyom_mb": 61.1,
+ "osszes_rss_mb": 133.5
+}

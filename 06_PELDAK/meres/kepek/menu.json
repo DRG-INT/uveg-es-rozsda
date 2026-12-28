@@ -1,0 +1,253 @@
+[
+  {
+    "gomb" : "",
+    "cim" : "Cédula",
+    "al" : [
+      {
+        "cim" : "A Cédula névjegye",
+        "gomb" : "",
+        "mod" : 0
+      },
+      "-",
+      {
+        "cim" : "Beállítások…",
+        "gomb" : ",",
+        "mod" : 1048576
+      },
+      "-",
+      {
+        "cim" : "Elrejtés",
+        "gomb" : "h",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "A többi elrejtése",
+        "gomb" : "h",
+        "mod" : 1572864
+      },
+      {
+        "cim" : "Mind látszik",
+        "gomb" : "",
+        "mod" : 0
+      },
+      "-",
+      {
+        "cim" : "Kilépés",
+        "gomb" : "q",
+        "mod" : 1048576
+      }
+    ],
+    "mod" : 1048576
+  },
+  {
+    "gomb" : "",
+    "cim" : "Kártya",
+    "al" : [
+      {
+        "cim" : "Új cédula",
+        "gomb" : "n",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Behozás fájlból…",
+        "gomb" : "",
+        "mod" : 0
+      }
+    ],
+    "mod" : 1048576
+  },
+  {
+    "gomb" : "",
+    "cim" : "Szerkesztés",
+    "al" : [
+      {
+        "cim" : "Visszavonás",
+        "gomb" : "z",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Mégis",
+        "gomb" : "z",
+        "mod" : 1179648
+      },
+      "-",
+      {
+        "cim" : "Kivágás",
+        "gomb" : "x",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Másolás",
+        "gomb" : "c",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Beillesztés",
+        "gomb" : "v",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Mindent kijelöl",
+        "gomb" : "a",
+        "mod" : 1048576
+      },
+      "-",
+      {
+        "gomb" : "",
+        "cim" : "Writing Tools",
+        "al" : [
+          {
+            "cim" : "Show Writing Tools",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          "-",
+          {
+            "cim" : "Proofread",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Rewrite",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          "-",
+          {
+            "cim" : "Make Friendly",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Make Professional",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Make Concise",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          "-",
+          {
+            "cim" : "Summarize",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Create Key Points",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Make List",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Make Table",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          "-",
+          {
+            "cim" : "Compose…",
+            "gomb" : "",
+            "mod" : 1048576
+          }
+        ],
+        "mod" : 1048576
+      },
+      "-",
+      {
+        "gomb" : "",
+        "cim" : "AutoFill",
+        "al" : [
+          {
+            "cim" : "Contact…",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Passwords…",
+            "gomb" : "",
+            "mod" : 1048576
+          },
+          {
+            "cim" : "Credit Card…",
+            "gomb" : "",
+            "mod" : 1048576
+          }
+        ],
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Start Dictation…",
+        "gomb" : "d",
+        "mod" : 8388608
+      },
+      {
+        "cim" : "Start Dictation…",
+        "gomb" : "d",
+        "mod" : 8388608
+      },
+      {
+        "cim" : "Emoji & Symbols",
+        "gomb" : " ",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Emoji & Symbols",
+        "gomb" : " ",
+        "mod" : 1310720
+      },
+      {
+        "cim" : "Emoji & Symbols",
+        "gomb" : "e",
+        "mod" : 8388608
+      }
+    ],
+    "mod" : 1048576
+  },
+  {
+    "gomb" : "",
+    "cim" : "Ablak",
+    "al" : [
+      {
+        "cim" : "Kicsinyítés",
+        "gomb" : "m",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Bezárás",
+        "gomb" : "w",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Close All",
+        "gomb" : "w",
+        "mod" : 1572864
+      },
+      "-",
+      {
+        "cim" : "Beállítások",
+        "gomb" : "",
+        "mod" : 1048576
+      },
+      {
+        "cim" : "Cédula",
+        "gomb" : "",
+        "mod" : 1048576
+      }
+    ],
+    "mod" : 1048576
+  },
+  {
+    "gomb" : "",
+    "cim" : "Súgó",
+    "al" : [
+
+    ],
+    "mod" : 1048576
+  }
+]

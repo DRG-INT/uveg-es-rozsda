@@ -1,0 +1,25 @@
+idő: három futás 83, 97 és 102 s, a középső 97 (npm run build, fordítás elölről, .app, DMG)
+4742544 Contents/MacOS/cedula
+317440 Contents/MacOS/szamlalo
+84401 Contents/Resources/icon.icns
+1411 Contents/Info.plist
+2658 Contents/_CodeSignature/CodeResources
+5036	Cédula.app
+2524858 ../dmg/Cédula_0.1.0_aarch64.dmg
+Executable=~/Tauri_Konyv/06_PELDAK/target/release/bundle/macos/Cédula.app/Contents/MacOS/cedula
+Identifier=hu.pelda.cedula
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=9456 flags=0x10002(adhoc,runtime) hashes=289+3 location=embedded
+Signature=adhoc
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=27.3.0
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=0 size=12
+Total signatures=1
+Chosen signature=1
+--prepared:~/Tauri_Konyv/06_PELDAK/target/release/bundle/macos/Cédula.app/Contents/MacOS/szamlalo
+--validated:~/Tauri_Konyv/06_PELDAK/target/release/bundle/macos/Cédula.app/Contents/MacOS/szamlalo
+Cédula.app: valid on disk
+Cédula.app: satisfies its Designated Requirement
+Cédula.app: rejected

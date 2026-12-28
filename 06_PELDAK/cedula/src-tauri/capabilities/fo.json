@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "fo",
+  "description": "A főablak: cédulák, és böngészőben nyíló hivatkozás.",
+  "windows": ["main"],
+  "permissions": [
+    "olvasas",
+    "iras",
+    "allow-beallitas-olvas",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [{ "url": "https://*" }]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# A saját parancsok jogai, csoportokban. Az allow-… jogokat a
+# build.rs listájából a fordítás írja meg.
+
+[[set]]
+identifier = "olvasas"
+description = "Cédulák listázása és keresése, szövegszámlálás."
+permissions = [
+  "allow-cedula-lista",
+  "allow-cedula-szoszam",
+  "allow-cedula-varakozo",
+]
+
+[[set]]
+identifier = "iras"
+description = "Cédulák létrehozása, átírása, törlése, behozása."
+permissions = [
+  "allow-cedula-letrehoz",
+  "allow-cedula-modosit",
+  "allow-cedula-torol",
+  "allow-cedula-behoz",
+]

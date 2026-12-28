@@ -1,0 +1,21 @@
+   Compiling probak v0.1.0 (~/Tauri_Konyv/06_PELDAK/probak)
+    Finished `test` profile [unoptimized] target(s) in 58.18s
+     Running tests/kapu.rs (~/Tauri_Konyv/06_PELDAK/target/debug/deps/kapu-8e9a252ecac51f91)
+
+running 7 tests
+test a_kezeletlen_allapot_futas_kozben_derul_ki ... state not managed for field `szam` on command `allapotos`. You must call `.manage()` before using this command
+ok
+test a_leiras_peldaja_tiltott ... url not allowed on the configured scope: http://test.tauri.app/data.json
+ok
+test a_tiltas_viszont_mindenkire ... alfa explicitly denied on origin local
+
+referenced by: capability: b, permission: deny-alfa
+ok
+test ablaknevek_mintaval ... ok
+test ami_a_listabol_kimaradt_az_hivhatatlan ... kimaradt not allowed. Command not found
+ok
+test az_engedely_ablakra_szol ... ok
+test idegen_webhely_kulon_engedellyel ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

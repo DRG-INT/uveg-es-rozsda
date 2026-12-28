@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cedula-torol"
+description = "Enables the cedula_torol command without any pre-configured scope."
+commands.allow = ["cedula_torol"]
+
+[[permission]]
+identifier = "deny-cedula-torol"
+description = "Denies the cedula_torol command without any pre-configured scope."
+commands.deny = ["cedula_torol"]

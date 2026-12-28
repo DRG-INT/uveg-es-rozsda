@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Cédula",
+  "mainBinaryName": "cedula",
+  "version": "0.1.0",
+  "identifier": "hu.pelda.cedula",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist",
+    "removeUnusedCommands": true
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Cédula",
+        "width": 920,
+        "height": 600,
+        "minWidth": 640,
+        "minHeight": 420
+      }
+    ],
+    "security": {
+      "capabilities": ["fo", "beallitasok"],
+      "freezePrototype": true,
+      "csp": {
+        "default-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'"
+      },
+      "devCsp": {
+        "default-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost ws://localhost:1420",
+        "style-src": "'self' 'unsafe-inline'"
+      }
+    }
+  },
+  "plugins": {
+    "deep-link": { "desktop": { "schemes": ["cedula"] } }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Productivity",
+    "copyright": "© 2026 Lizicska Péter Pál",
+    "shortDescription": "Jegyzetcédulák",
+    "externalBin": ["binaries/szamlalo"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": { "minimumSystemVersion": "11.0", "signingIdentity": "-" },
+    "windows": {
+      "nsis": {
+        "languages": ["Hungarian"],
+        "customLanguageFiles": { "Hungarian": "telepito/Hungarian.nsh" }
+      },
+      "wix": {
+        "language": { "hu-HU": { "localePath": "telepito/hu-HU.wxl" } }
+      }
+    }
+  }
+}

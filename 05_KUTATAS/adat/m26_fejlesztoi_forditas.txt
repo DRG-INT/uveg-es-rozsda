@@ -1,0 +1,17 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 41.65s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 13.11s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.99s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.37s
+2541	~/Tauri_Konyv/06_PELDAK/target/debug
+# debug = 0
+    Finished `dev` profile [unoptimized] target(s) in 35.94s
+    Finished `dev` profile [unoptimized] target(s) in 2.59s
+    Finished `dev` profile [unoptimized] target(s) in 1.73s
+    Finished `dev` profile [unoptimized] target(s) in 1.63s
+1387	~/Tauri_Konyv/06_PELDAK/target/debug
+# debug = line-tables-only
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 44.36s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.19s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.66s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.71s
+1779	~/Tauri_Konyv/06_PELDAK/target/debug

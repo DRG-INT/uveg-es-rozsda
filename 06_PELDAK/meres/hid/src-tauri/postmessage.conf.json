@@ -1,0 +1,1 @@
+{ "app": { "security": { "csp": "default-src 'self'; connect-src asset: http://asset.localhost" } } }

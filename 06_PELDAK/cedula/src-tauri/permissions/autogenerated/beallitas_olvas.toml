@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-beallitas-olvas"
+description = "Enables the beallitas_olvas command without any pre-configured scope."
+commands.allow = ["beallitas_olvas"]
+
+[[permission]]
+identifier = "deny-beallitas-olvas"
+description = "Denies the beallitas_olvas command without any pre-configured scope."
+commands.deny = ["beallitas_olvas"]

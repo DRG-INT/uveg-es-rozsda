@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-beallitas-ir"
+description = "Enables the beallitas_ir command without any pre-configured scope."
+commands.allow = ["beallitas_ir"]
+
+[[permission]]
+identifier = "deny-beallitas-ir"
+description = "Denies the beallitas_ir command without any pre-configured scope."
+commands.deny = ["beallitas_ir"]

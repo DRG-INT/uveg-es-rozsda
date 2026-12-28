@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-keszit"
+description = "Enables the keszit command without any pre-configured scope."
+commands.allow = ["keszit"]
+
+[[permission]]
+identifier = "deny-keszit"
+description = "Denies the keszit command without any pre-configured scope."
+commands.deny = ["keszit"]

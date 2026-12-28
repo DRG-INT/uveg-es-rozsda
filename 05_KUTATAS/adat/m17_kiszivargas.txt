@@ -1,0 +1,6 @@
+# A navigációs őr előtt
+{"mod": "GET", "ut": "/navig?{\"fetch\":\"TypeError: Load failed\",\"onerror\":false,\"beagyazott_szkript\":false,\"szabalysertesek\":[\"script-src-elem\",\"script-src-elem\",\"connect-src\",\"img-src\",\"frame-src\",\"form-action\",\"script-src-attr\"]}", "test": ""}
+{"mod": "GET", "ut": "/jelentes?van híd; elutasítva: Command cedula_lista not allowed by ACL", "test": ""}
+
+# Az őrrel (a kiszolgálóhoz semmi nem érkezett)
+napló: [cedula_lib][WARN] tiltott navigáció: Some("127.0.0.1")
